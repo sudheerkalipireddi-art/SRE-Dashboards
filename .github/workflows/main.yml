@@ -1,0 +1,6 @@
+
+checks:
+	bash scripts/run_all_checks.sh
+ssl:
+	python3 tools/ssl_expiry.py $(DOMAINS)
+  
